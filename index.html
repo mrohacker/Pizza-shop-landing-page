@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Restaurant</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Food Restaurant</div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Menu</a></li>
+    <li><a href="#">Gallery</a></li>
+    <li><a href="#">Find Us</a></li>
+  </ul>
+  <div class="nav-icons">
+    <span>🔍</span>
+    <span>👤</span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <p class="hero-tag">Welcome to our restaurant</p>
+    <h1>Craving for a <span>chessy pizza?</span></h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <a href="#" class="btn">Order Now</a>
+    <a href="#" class="btn btn-outline">Our Menu</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="section-header" style="text-align:left; margin-bottom:0">
+      <h2 style="display:block; text-align:left">ABOUT US</h2>
+      <div style="width:60px; height:3px; background:var(--gold); margin:12px 0 24px"></div>
+      <div class="about-text">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque ipsa quae ab illo inventore veritatis.</p>
+      </div>
+    </div>
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600" alt="Chef making pizza">
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" style="padding: 80px 40px; background: var(--bg)">
+  <div class="section-header">
+    <h2>MENU</h2>
+  </div>
+  <div class="menu" style="padding:0">
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400" alt="Pizza">
+        <div class="menu-card-body">
+          <h3>CHEZE PIZAA</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+          <span class="price">$12.99</span>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Pizza">
+        <div class="menu-card-body">
+          <h3>DOVEN PIZZA</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+          <span class="price">$14.99</span>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400" alt="Salad">
+        <div class="menu-card-body">
+          <h3>GREEK SALAD</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+          <span class="price">$8.99</span>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400" alt="Burger">
+        <div class="menu-card-body">
+          <h3>CHEZE BURGER</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+          <span class="price">$11.99</span>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=400" alt="Breakfast">
+        <div class="menu-card-body">
+          <h3>EGGS BENEDICT</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+          <span class="price">$9.99</span>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400" alt="BBQ">
+        <div class="menu-card-body">
+          <h3>BBQ PLATTER</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+          <span class="price">$18.99</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAROUSEL -->
+<section class="carousel-section" id="carousel">
+  <div class="section-header">
+    <h2>Carousel</h2>
+  </div>
+  <div class="carousel">
+    <div class="carousel-track" id="track">
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900" alt="Pizza">
+      </div>
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900" alt="BBQ">
+      </div>
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=900" alt="Salad">
+      </div>
+    </div>
+    <button class="carousel-btn prev" onclick="move(-1)">&#8249;</button>
+    <button class="carousel-btn next" onclick="move(1)">&#8250;</button>
+  </div>
+  <div class="carousel-dots">
+    <div class="dot active" onclick="goTo(0)"></div>
+    <div class="dot" onclick="goTo(1)"></div>
+    <div class="dot" onclick="goTo(2)"></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" style="padding: 80px 40px; background: var(--bg)">
+  <div class="section-header">
+    <h2>Gallery</h2>
+  </div>
+  <div class="gallery">
+    <div class="gallery-grid">
+      <img class="g1" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza">
+      <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400" alt="Pizza 2">
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Pizza 3">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400" alt="Salad">
+      <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=400" alt="Food">
+    </div>
+  </div>
+</section>
+
+<!-- FIND US -->
+<section class="find-us" id="findus">
+  <div class="section-header">
+    <h2>FIND US</h2>
+  </div>
+  <div class="find-us-inner">
+    <div>
+      <div class="find-us-text">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation.</p>
+      </div>
+      <div class="contact-item">
+        <span>📍</span>
+        <span>1 a-level 65, 154 Galaxy, Udis</span>
+      </div>
+      <div class="contact-item">
+        <span>📞</span>
+        <span>001-234-567</span>
+      </div>
+    </div>
+    <div class="map-placeholder">
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-0.1276%2C51.5074%2C-0.1176%2C51.5124&layer=mapnik"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <div class="footer-icon">🍕</div>
+  </div>
+  <div class="footer-contact">
+    <span><b>✉</b> restaurant@company.com</span>
+    <span><b>📞</b> 001-234-567</span>
+  </div>
+</footer>
+
+<script>
+  let current = 0;
+  const track = document.getElementById('track');
+  const dots = document.querySelectorAll('.dot');
+
+  function move(dir) {
+    current = (current + dir + 3) % 3;
+    update();
+  }
+
+  function goTo(i) {
+    current = i;
+    update();
+  }
+
+  function update() {
+    track.style.transform = `translateX(-${current * 100}%)`;
+    dots.forEach((d, i) => d.classList.toggle('active', i === current));
+  }
+
+  setInterval(() => move(1), 4000);
+</script>
+
+</body>
+</html>
