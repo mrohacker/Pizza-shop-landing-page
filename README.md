@@ -2,6 +2,9 @@
 
 A fully responsive restaurant website built with pure HTML and CSS.
 
+## Live Demo
+https://gleaming-blancmange-9de55f.netlify.app/
+
 ## 📸 Preview
 
 A modern dark-themed restaurant website featuring a hero section, menu, image carousel, gallery, and contact section.
